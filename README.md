@@ -8,7 +8,7 @@ RE:QARA решает проблему ослабления профессион�
 
 ## Демо
 
-- Сайт: https://reqara.vercel.app
+- Сайт: https://reqara.vercel.app (https://drive.google.com/file/d/1llr1gwSusudQQzJwJodmHT6t_wxqw7Ub/view?usp=sharing)
 - Репозиторий: https://github.com/meirambekad-gif/RE-QARA
 
 Для проверки продукта откройте сайт, выберите профессиональное направление, укажите свои предпочтения и получите рекомендацию подходящей миссии.
